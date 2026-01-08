@@ -3,12 +3,12 @@ name: CI/CD Pipeline
 on:
   push:
     branches:
-      - main
+      - solution
     tags:
       - 'v*'
   pull_request:
     branches:
-      - main
+      - solution
 
 jobs:
   test:
